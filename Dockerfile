@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Qt WASM Builder — Alpine Linux
-# Pinned to Alpine 3.24.2 (latest stable as of Sep 2026).
+# Pinned to Alpine 3.25.0 (latest stable as of Dec 2026).
 # Update the base tag when newer Alpine releases are available.
 #
 # Build:
@@ -12,7 +12,7 @@
 #     cmake -B build -S . -G Ninja
 #
 # Override Qt or emsdk version at build time:
-#   docker build --build-arg QT_VER=6.11.1 --build-arg EMSDK_VER=5.0.5 ...
+#   docker build --build-arg QT_VER=6.12.0 --build-arg EMSDK_VER=5.0.5 ...
 
 FROM alpine:3.25.0
 
@@ -20,8 +20,8 @@ FROM alpine:3.25.0
 # Build arguments — change these to pin different versions
 # ------------------------------------------------------------------
 # NOTE(anas): You can get the latest Qt6 version from: https://doc.qt.io/qt-6/qt-releases.html
-ARG QT_VER=6.12.0
-# IMPORTANT(anas): The supported version of Emscripten for 6.12.0 is Emscripten 5.0.5.
+ARG QT_VER=6.12.1
+# IMPORTANT(anas): The supported version of Emscripten for 6.12.1 is Emscripten 5.0.5.
 # ref: https://doc.qt.io/qt-6/wasm.html
 ARG EMSDK_VER=5.0.5
 ARG VARIANT
