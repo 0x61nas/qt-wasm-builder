@@ -14,7 +14,7 @@
 # Override Qt or emsdk version at build time:
 #   docker build --build-arg QT_VER=6.12.0 --build-arg EMSDK_VER=5.0.5 ...
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # ------------------------------------------------------------------
 # Build arguments — change these to pin different versions
